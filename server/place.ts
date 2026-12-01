@@ -96,7 +96,7 @@ function solve(
   poolClosedDays: number[],
   hours?: DayHours,
 ): Timed[] {
-  let best: { score: number; timed: Timed[] } | null = null
+  const best: { current: { score: number; timed: Timed[] } | null } = { current: null }
   const assign = new Map<number, number>()
 
   const scoreOf = (timed: Timed[], flexed: boolean) => {
@@ -116,7 +116,7 @@ function solve(
     const timed = arrange(stayers, movers, assign, fixed, flexed, poolClosedDays, hours)
     if (!timed) return
     const score = scoreOf(timed, flexed)
-    if (!best || score < best.score) best = { score, timed }
+    if (!best.current || score < best.current.score) best.current = { score, timed }
   }
 
   const walk = (index: number) => {
@@ -132,11 +132,11 @@ function solve(
   }
 
   walk(0)
-  if (!best) {
+  if (!best.current) {
     const names = movers.map((group) => DAY_NAMES[group.day]).join(', ')
     throw new Error(`No day can hold ${names || 'the week'} without splitting it.`)
   }
-  return best.timed
+  return best.current.timed
 }
 
 function arrange(
