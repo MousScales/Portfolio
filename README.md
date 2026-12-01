@@ -1,6 +1,6 @@
 # Moustapha Gueye — Developer Portfolio
 
-### Software Engineering | Computer Science | Quantitative Development
+### Software Engineering | Computer Science
 
 **TypeScript · React · Vite · Software Architecture · Type Safety · Frontend Engineering**
 
@@ -8,7 +8,7 @@
 
 ## Overview
 
-This repository contains the source code for my personal developer portfolio, built to showcase my technical projects, software engineering experience, and interests in computer science and quantitative development.
+This repository contains the source code for my personal developer portfolio, built to showcase my technical projects, software engineering experience, and interest in a career in software engineering.
 
 Developed with React, TypeScript, and Vite, the application emphasizes modular architecture, reusable components, type-safe development, and maintainable code.
 
@@ -139,11 +139,11 @@ This project demonstrates foundational software engineering practices relevant t
 - **Event-Driven Programming:** Managing user interactions and interface state through React hooks.
 - **Build Automation:** Incorporating type checking and production compilation into a repeatable workflow.
 
-These principles provide a foundation for further work in systems programming, data-intensive applications, and quantitative software engineering.
+These principles provide a foundation for further work in systems programming, data-intensive applications, and software engineering.
 
 ## About Me
 
-I'm Moustapha Gueye, a Computer & Data Science student at New York University with interests in software engineering, systems programming, and quantitative development.
+I'm Moustapha Gueye, a Computer & Data Science student at New York University, interested in a career in software engineering and in systems programming.
 
 My technical interests include C++, Python, algorithms, data structures, and the engineering of reliable, high-performance software.
 

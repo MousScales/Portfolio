@@ -35,8 +35,8 @@ export function Footer() {
         <div className="footer__identity">
           <p className="footer__name">{person.name}</p>
           <p className="footer__line">
-            Mathematics &amp; Computer Science · Financial Engineering Minor · Aspiring Quantitative
-            Developer · Ironman in Training · It won&rsquo;t always be 70 and sunny
+            Mathematics &amp; Computer Science · Financial Engineering Minor · Interested in a Career in
+            Software Engineering · Ironman in Training · It won&rsquo;t always be 70 and sunny
           </p>
         </div>
 

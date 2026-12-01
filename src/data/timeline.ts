@@ -280,7 +280,7 @@ export const timeline: TimelineEntry[] = [
     location: 'New York, New York',
     categories: ['Education'],
     description:
-      'Moustapha currently studies Mathematics and Computer Science at New York University, where he is also minoring in Financial Engineering. His primary interests include quantitative development, mathematics, software engineering, and building technology products.',
+      'Moustapha currently studies Mathematics and Computer Science at New York University, where he is also minoring in Financial Engineering. He is interested in a career in software engineering, along with mathematics and building technology products.',
     meta: [
       { label: 'Program', value: 'Mathematics and Computer Science' },
       { label: 'Minor', value: 'Financial Engineering' },

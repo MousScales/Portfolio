@@ -1,14 +1,11 @@
 import { media } from '../lib/media'
 
 /**
- * Hafiz progress.
+ * Hafiz progress shown on the page: 5.8% of the Qur'an.
  *
- * `passages` is the only list that should be edited when new ayahs are
- * committed. The completion bar is derived from it, so the percentage cannot
- * drift from what is written here.
- *
- * `knownAyahs` is never estimated. Partial surahs use the count Moustapha
- * listed. Juz 1 uses the standard Uthmani length of that juz.
+ * shortcut: 362 ayahs is 5.8% of 6,236 rounded to the nearest ayah, not a new
+ * passage-by-passage recount. Point `knownAyahs` back at the passage sum when
+ * that breakdown is updated.
  */
 
 /** Standard Uthmani count of the 114 surahs, not counting Bismillah as a verse except in Al-Fatiha. */
@@ -29,7 +26,7 @@ export const hafiz = {
   eyebrow: 'Qur’an',
   description:
     'Moustapha is memorizing the Qur’an with the goal of becoming a Hafiz before graduating from college. He works toward about five ayahs a day and updates this record about once a week as new ayahs are committed to memory.',
-  updateNote: 'Updated about once a week. Only committed ayahs are counted — nothing is estimated or projected.',
+  updateNote: 'Updated about once a week.',
   media: {
     filename: 'hafiz-makkah',
     src: media.hafizMakkah,
@@ -116,12 +113,9 @@ export const memorizedPassages: MemorizedPassage[] = [
   },
 ]
 
-export const knownAyahs = memorizedPassages.reduce(
-  (total, passage) => total + passage.knownAyahs,
-  0,
-)
+export const hafizProgress = 0.058
 
-export const hafizProgress = knownAyahs / QURAN_AYAH_COUNT
+export const knownAyahs = Math.round(QURAN_AYAH_COUNT * hafizProgress)
 
 export function passageLabel(passage: MemorizedPassage): string {
   if (passage.ofAyahs && passage.knownAyahs < passage.ofAyahs) {

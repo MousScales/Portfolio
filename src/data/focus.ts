@@ -3,15 +3,15 @@ import { media } from '../lib/media'
 /** Content for the "What I'm Building Toward" section. */
 
 export const quantFocus = {
-  title: 'Quantitative Development',
-  eyebrow: 'Career Goal',
+  title: 'Software Engineering',
+  eyebrow: 'Career Interest',
   /** Shown as a small credential line directly under the panel title. */
   study: 'New York University — Mathematics and Computer Science, minoring in Financial Engineering',
   description:
-    'Moustapha is studying mathematics and computer science, with a minor in financial engineering, to prepare for quantitative development. The work is public on GitHub as much as it is on a problem set: LearningCpp is the C++ log, and the same profile holds the products he has already shipped.',
-  /** Framing note so the goal is never mistaken for a current job title. */
+    'Moustapha is studying mathematics and computer science, with a minor in financial engineering, and is interested in a career in software engineering. The work is public on GitHub as much as it is on a problem set: LearningCpp is the C++ log, and the same profile holds the products he has already shipped.',
+  /** Framing note so the interest is never mistaken for a current job title. */
   clarification:
-    'He is not a practicing quantitative developer. He is a Mathematics and Computer Science student doing the unglamorous part first — the foundation, committed in public.',
+    'He is a Mathematics and Computer Science student doing the unglamorous part first — the foundation, committed in public.',
   areas: [
     'C++',
     'Python',
@@ -27,7 +27,7 @@ export const quantFocus = {
       title: 'LearningCpp',
       status: 'GitHub',
       href: 'https://github.com/MousScales/LearningCpp',
-      text: 'A public C++ log: algorithms, data structures, memory management, and systems programming, aimed at quantitative development.',
+      text: 'A public C++ log: algorithms, data structures, memory management, and systems programming.',
     },
     {
       title: 'LeetCode',
@@ -38,7 +38,7 @@ export const quantFocus = {
       title: 'MousScales',
       status: 'GitHub',
       href: 'https://github.com/MousScales',
-      text: 'GeniusAI, Hudā, Samba, Styld, and Plates live in the same profile. The career goal and the shipped software are one body of work.',
+      text: 'GeniusAI, Hudā, Samba, Styld, and Plates live in the same profile. The software he has shipped is the work.',
     },
   ],
 } as const

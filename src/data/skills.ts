@@ -49,7 +49,7 @@ export const featuredFocus: FeaturedFocus[] = [
     id: 'study',
     index: '03',
     title: 'Mathematics & Computer Science',
-    text: 'Studying Mathematics and Computer Science at NYU, minoring in Financial Engineering, with a focus on quantitative development.',
+    text: 'Studying Mathematics and Computer Science at NYU, minoring in Financial Engineering, and interested in a career in software engineering.',
   },
 ]
 
@@ -112,7 +112,6 @@ export const skillGroups: SkillGroup[] = [
     id: 'interests',
     title: 'Interests',
     items: [
-      { label: 'Quantitative development' },
       { label: 'Software engineering' },
       { label: 'Data-driven systems' },
       { label: 'Entrepreneurship' },
